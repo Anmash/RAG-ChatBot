@@ -1,0 +1,30 @@
+# Environment
+.env
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Vector database
+vector_store/
+
+# Reports
+reports/
+
+# IDE
+.vscode/
+.idea/
+
+# DeepEval
+.deepeval/
+
+# Gradio
+.gradio/
+
+# Pytest
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db

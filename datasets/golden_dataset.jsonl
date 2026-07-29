@@ -1,0 +1,15 @@
+{"question":"How many annual leave days does a full-time employee receive each year?","expected_answer":"Every full-time employee is entitled to 20 annual leave days per calendar year."}
+{"question":"Can unused annual leave be carried forward?","expected_answer":"Yes. A maximum of 5 unused annual leave days can be carried forward to the next calendar year, and they expire after six months."}
+{"question":"How many paid sick leave days does an employee receive?","expected_answer":"Employees receive 10 paid sick leave days each year."}
+{"question":"How many casual leave days are provided annually?","expected_answer":"Employees receive 5 casual leave days annually, and they cannot be carried forward."}
+{"question":"Who is eligible for maternity leave?","expected_answer":"Eligible female employees are entitled to 26 weeks of paid maternity leave."}
+{"question":"How many days of paternity leave are available?","expected_answer":"Eligible male employees are entitled to 10 working days of paid paternity leave."}
+{"question":"Is health insurance available for employees?","expected_answer":"Yes. All full-time employees are automatically enrolled in the company's health insurance plan after joining."}
+{"question":"Who can be covered as dependents under the health insurance policy?","expected_answer":"Employees may enroll their spouse and up to two dependent children."}
+{"question":"What types of medical expenses are covered by the health insurance policy?","expected_answer":"The policy covers in-patient hospitalization, day-care medical procedures, emergency treatment, and cashless hospitalization at network hospitals."}
+{"question":"When must reimbursement claims be submitted?","expected_answer":"Reimbursement claims must be submitted within 30 days of discharge."}
+{"question":"Are cosmetic procedures covered under the health insurance policy?","expected_answer":"No. Cosmetic procedures are excluded from the health insurance policy."}
+{"question":"How can employees get help with insurance-related questions?","expected_answer":"Employees can contact the HR Benefits Team for policy-related queries."}
+{"question":"Name three public holidays observed by the company.","expected_answer":"Examples include Republic Day, Independence Day, and Diwali."}
+{"question":"What happens if an employee works on a public holiday?","expected_answer":"Employees may receive either compensatory leave or overtime compensation, subject to manager approval."}
+{"question":"Are holiday dates the same every year?","expected_answer":"No. Holiday dates are published annually by HR, and regional holidays may vary depending on office location."}
