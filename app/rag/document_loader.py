@@ -1,29 +1,19 @@
-from pathlib import Path
-
+from langchain_community.document_loaders import DirectoryLoader, PyPDFLoader
 from app.config.settings import BASE_DIR, settings
 
-
 class DocumentLoader:
-
     def __init__(self):
         self.knowledge_path = BASE_DIR / settings.KNOWLEDGE_PATH
 
-    def load_documents(self) -> list[dict]:
-        """
-        Load all .txt documents from the knowledge folder.
-        """
+    def load_documents(self):
+        if not self.knowledge_path.is_dir():
+            raise FileNotFoundError(f"Knowledge directory not found: {self.knowledge_path}")
 
-        documents = []
+        loader = DirectoryLoader(path=str(self.knowledge_path),glob="*.pdf",loader_cls=PyPDFLoader,
+                                 silent_errors=False,)
 
-        for file_path in self.knowledge_path.glob("*.txt"):
+        documents = loader.load()
 
-            content = file_path.read_text(encoding="utf-8").strip()
-
-            documents.append(
-                {
-                    "source": file_path.name,
-                    "content": content,
-                }
-            )
-
+        if not documents:
+            raise ValueError(f"No PDF pages loaded from: {self.knowledge_path}")
         return documents
